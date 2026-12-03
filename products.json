@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "name": "Телефон",
+        "price": 15000,
+        "inStock": true
+    },
+    {
+        "id": 2,
+        "name": "Ноутбук",
+        "price": 45000,
+        "inStock": false
+    },
+    {
+        "id": 3,
+        "name": "Наушники",
+        "price": 2500,
+        "inStock": true
+    },
+    {
+        "id": 4,
+        "name": "Мышка",
+        "price": 800,
+        "inStock": true
+    },
+    {
+        "id": 5,
+        "name": "Монитор",
+        "price": 12000,
+        "inStock": false
+    }
+]
